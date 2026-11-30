@@ -1,0 +1,13 @@
+ticket_id,opened_at,site,category,equipment,summary,reported_error
+FLD-101,18:30,CD-SP-01,Expedicao,Impressora Zebra ZT411,Impressora nao gera etiqueta de frete na bancada 02,HTTP 504 timeout freight-label-svc
+FLD-102,18:31,CD-SP-01,Expedicao,Coletor Zebra TC52,Coletor trava ao finalizar bipagem de pedido para expedicao,Gateway Timeout 504 na API de etiquetas
+FLD-103,18:32,CD-MG-02,Expedicao,Impressora Zebra ZT411,Fila de etiquetas parada ha 15 minutos no setor B,Erro 504 ao consultar freight-label-svc
+FLD-104,18:33,CD-RJ-01,Hardware,Impressora Zebra ZT411,Cabeca termica queimada na Doca 04 imprimindo faixa em branco,Falha fisica de hardware - requer substituicao
+FLD-105,18:34,CD-MG-02,Expedicao,Coletor Zebra TC52,Operadores nao conseguem emitir etiqueta de despacho,Timeout 504 integracao frete/ERP
+FLD-106,18:35,CD-SP-01,Expedicao,Estacao Packing 07,Tela de despacho retorna erro ao gerar codigo de rastreio,freight-label-svc HTTP 504
+FLD-107,18:36,LOJA-SP-PAULISTA,Infra Local,Switch PoE Rack Caixa,Switch PoE apagou apos oscilacao eletrica e derrubou PDVs 01 e 02,Sem energia no rack - requer tecnico local
+FLD-108,18:37,CD-SP-01,Acesso WMS,Terminal Packing 03,Novo operador temporario sem perfil de acesso no WMS,Solicitacao de permissao N1 remoto
+FLD-109,18:38,CD-MG-02,Expedicao,Estacao Packing 01,Erro intermitente ao imprimir etiqueta de transportadora,Timeout 504 na API de etiquetas de frete
+FLD-110,18:39,CD-PR-01,Hardware,Coletor RF Picking,3 coletores com bateria inchada desligando em menos de 10 minutos,Troca fisica de baterias necessaria
+FLD-111,18:40,LOJA-BH-SAVASSI,Rede,Link Backup 4G,Link secundario 4G oscilando mas link primario fibra operando normal,Monitoramento remoto - sem impacto PDV
+FLD-112,18:41,LOJA-RJ-BARRA,Hardware,Leitor Optico USB PDV 03,Cabo rompido no leitor de codigo de barras do PDV 03,Troca fisica de periferico

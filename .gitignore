@@ -1,0 +1,17 @@
+# Presenter-only and on-demand workshop materials (NEVER commit or push)
+presenter/
+HANDSON_GUIDE*.md
+GUIA_FACILITADOR*.md
+PROMPTS_*.md
+GABARITO*.md
+DEMO_KIT*.md
+BUILD_RECIPE*.md
+*.local.md
+
+# Local environment & runtime artifacts
+.env
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
